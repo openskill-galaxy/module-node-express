@@ -1,6 +1,7 @@
 {
-  "short_name": "OpenSkill Module",
-  "name": "OpenSkill Galaxy — 学习自测模块",
+  "short_name": "Node.js 与 Ex",
+  "name": "OpenSkill Galaxy — Node.js 与 Express 后端开发",
+  "description": "面向JavaScriptTypeScript学习者和全栈开发入门者系统学习Node.js运行时npm模块系统异步编程HTTPExpressREST API中间件JWT数据库连接ORM接口测试日志部署和后端项目实战的静态学习模块。",
   "icons": [
     {
       "src": "favicon.svg",
@@ -8,9 +9,10 @@
       "sizes": "any"
     }
   ],
-  "start_url": ".",
-  "background_color": "#fbfbfd",
-  "theme_color": "#4f46e5",
+  "start_url": "/module-node-express/",
+  "scope": "/module-node-express/",
+  "background_color": "#f4f5fa",
+  "theme_color": "#3039c9",
   "display": "standalone",
   "orientation": "portrait"
 }

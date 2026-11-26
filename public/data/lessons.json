@@ -3,66 +3,106 @@
     "id": "mod-node-express-l-1",
     "courseId": "mod-node-express-c-1",
     "order": 1,
-    "title": "Node.js 与 Express 后端开发 环境依赖搭建与运行机制",
+    "title": "模块系统与依赖锁定",
     "slug": "lesson-1-1",
-    "summary": "了解平台运行依赖、环境参数配置以及本地运行引导流程。",
-    "contentMarkdown": "# Node.js 与 Express 后端开发 环境依赖搭建与运行机制\n          \n## 1. 概述与背景\n在进行 `Node.js 与 Express 后端开发` 的开发实践中，`Node.js 与 Express 后端开发 环境依赖搭建与运行机制` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// Node.js 与 Express 后端开发 生产实践示例\nconsole.log(\"Initializing Node.js 与 Express 后端开发 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括模块系统、ESM、npm、依赖管理。",
+    "contentMarkdown": "## 例题1 · ESM\n\n关于 CommonJS 与 ES Module，下列说法正确的有哪些？\n\n- A. CommonJS 使用 require/module.exports，加载是同步的\n- B. ESM 使用 import/export，支持静态分析和 tree-shaking\n- C. 在 package.json 中设置 \"type\": \"module\" 后 .js 文件按 ESM 解析\n- D. CommonJS 的 require 可以在 ESM 文件中直接使用而无需任何处理\n\n**参考答案**　A、B、C\n\nA、B、C 是两种模块体系的基本事实。ESM 文件中没有全局 require，需通过 module.createRequire 创建或改用 import；反之 CommonJS 也不能直接 import ESM（需动态 import()），故 D 错误。\n\n## 例题2 · 依赖管理\n\nnpm 中 package-lock.json 的主要作用是？\n\n- A. 记录项目的启动脚本\n- B. 锁定依赖树中每个包的确切版本与来源，保证安装结果可复现\n- C. 缓存已下载的包内容以加速安装\n- D. 声明项目对 Node 版本的要求\n\n**参考答案**　B\n\npackage-lock.json 记录整棵依赖树的精确版本、下载地址和完整性哈希，使不同机器、不同时间 npm ci/install 得到一致的 node_modules。缓存由 npm cache 负责；Node 版本要求写在 package.json 的 engines 字段。",
+    "knowledgePoints": [
+      "nd-kp-0005",
+      "nd-kp-0002"
+    ],
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-node-express-q-16",
+      "mod-node-express-q-11"
+    ]
   },
   {
     "id": "mod-node-express-l-2",
     "courseId": "mod-node-express-c-1",
     "order": 2,
-    "title": "Node.js 与 Express 后端开发 配置文件覆盖与属性解析",
+    "title": "路由参数与 HTTP 语义",
     "slug": "lesson-1-2",
-    "summary": "学习多环境配置管理，利用环境变量覆盖规则进行定制开发。",
-    "contentMarkdown": "# Node.js 与 Express 后端开发 配置文件覆盖与属性解析\n          \n## 1. 概述与背景\n在进行 `Node.js 与 Express 后端开发` 的开发实践中，`Node.js 与 Express 后端开发 配置文件覆盖与属性解析` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// Node.js 与 Express 后端开发 生产实践示例\nconsole.log(\"Initializing Node.js 与 Express 后端开发 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括Express、路由、REST API、HTTP。",
+    "contentMarkdown": "## 例题1 · 路由\n\n在 Express 中，用于处理 GET /users 请求的正确写法是？\n\n- A. app.fetch('/users', handler)\n- B. app.get('/users', handler)\n- C. app.route.get('users', handler)\n- D. app.listen('/users', handler)\n\n**参考答案**　B\n\nExpress 用 app.get(path, handler) 注册 GET 路由，同理有 app.post/put/delete 等。app.listen 用于启动服务器监听端口，不是注册路由。\n\n## 例题2 · HTTP\n\nRESTful API 设计中，更新资源的部分字段最符合语义的 HTTP 方法是？\n\n- A. GET\n- B. POST\n- C. PUT\n- D. PATCH\n\n**参考答案**　D\n\nPATCH 表示对资源进行部分更新；PUT 语义是用完整表述替换整个资源且要求幂等；POST 常用于创建；GET 是安全的只读操作。",
+    "knowledgePoints": [
+      "nd-kp-0014",
+      "nd-kp-0015",
+      "nd-kp-0013"
+    ],
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-node-express-q-2",
+      "mod-node-express-q-9"
+    ]
   },
   {
     "id": "mod-node-express-l-3",
     "courseId": "mod-node-express-c-2",
     "order": 1,
-    "title": "Node.js 与 Express 后端开发 API 接口规范与数据通信",
+    "title": "中间件顺序与错误处理",
     "slug": "lesson-2-1",
-    "summary": "掌握高性能交互接口设计，实现模块间高效、轻量的数据传输。",
-    "contentMarkdown": "# Node.js 与 Express 后端开发 API 接口规范与数据通信\n          \n## 1. 概述与背景\n在进行 `Node.js 与 Express 后端开发` 的开发实践中，`Node.js 与 Express 后端开发 API 接口规范与数据通信` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// Node.js 与 Express 后端开发 生产实践示例\nconsole.log(\"Initializing Node.js 与 Express 后端开发 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括Express、中间件、错误处理。",
+    "contentMarkdown": "## 例题1 · 中间件\n\nExpress 中间件函数的标准签名是？\n\n- A. (req, res) => {} 且必须返回 Promise\n- B. (req, res, next) => {}，调用 next() 将控制权交给下一个中间件\n- C. (request, response, callback, error) => {}\n- D. (ctx, next) => {}\n\n**参考答案**　B\n\nExpress 普通中间件签名为 (req, res, next)，处理完后调用 next() 继续链路，或直接响应终止链路。(ctx, next) 是 Koa 的风格；四参数 (err, req, res, next) 是 Express 的错误处理中间件。\n\n## 例题2 · 错误处理\n\nExpress 中错误处理中间件与普通中间件的区别是？\n\n- A. 错误处理中间件必须注册在所有路由之前\n- B. 错误处理中间件的签名是 (err, req, res, next) 四个参数\n- C. 普通中间件不能调用 next(err)\n- D. Express 无法集中处理异步路由中的错误\n\n**参考答案**　B\n\nExpress 通过参数个数识别错误处理中间件：四参数 (err, req, res, next)，且通常注册在所有路由之后。任何中间件调用 next(err) 都会跳过后续普通中间件直达错误处理器。Express 5 已能自动捕获 async 函数中 reject 的错误（Express 4 需手动 catch 后 next(err)）。",
+    "knowledgePoints": [
+      "nd-kp-0014",
+      "nd-kp-0016",
+      "nd-kp-0017"
+    ],
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-node-express-q-4",
+      "mod-node-express-q-8"
+    ]
   },
   {
     "id": "mod-node-express-l-4",
     "courseId": "mod-node-express-c-2",
     "order": 2,
-    "title": "Node.js 与 Express 后端开发 核心控制器与数据校验机制",
+    "title": "事件循环与异步任务",
     "slug": "lesson-2-2",
-    "summary": "掌握核心控制器的异常处理、拦截器配置与入参格式合法性检查。",
-    "contentMarkdown": "# Node.js 与 Express 后端开发 核心控制器与数据校验机制\n          \n## 1. 概述与背景\n在进行 `Node.js 与 Express 后端开发` 的开发实践中，`Node.js 与 Express 后端开发 核心控制器与数据校验机制` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// Node.js 与 Express 后端开发 生产实践示例\nconsole.log(\"Initializing Node.js 与 Express 后端开发 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括事件循环、异步编程、性能、worker_threads。",
+    "contentMarkdown": "## 例题1 · 异步编程\n\n以下代码的输出顺序是？\n\nsetTimeout(() => console.log('timeout'), 0);\nsetImmediate(() => console.log('immediate'));\nprocess.nextTick(() => console.log('nextTick'));\nPromise.resolve().then(() => console.log('promise'));\nconsole.log('sync');\n\n- A. sync → nextTick → promise → timeout/immediate\n- B. sync → promise → nextTick → timeout → immediate\n- C. nextTick → sync → promise → immediate → timeout\n- D. sync → timeout → immediate → nextTick → promise\n\n**参考答案**　A\n\n同步代码最先执行；然后清空微任务：process.nextTick 队列优先于 Promise 微任务；随后进入事件循环宏任务阶段，setTimeout(0) 与 setImmediate 在主模块中的先后顺序不确定（受定时器精度影响）。\n\n## 例题2 · worker_threads\n\n以下代码存在的最主要问题是？\n\napp.get('/report', async (req, res) => {\n  const rows = await db.query('SELECT ...');\n  const result = heavyComputeSync(rows); // 同步计算 2 秒\n  res.json(result);\n});\n\n- A. await 不能用于路由处理函数\n- B. 同步重计算会阻塞事件循环 2 秒，期间所有其他请求都无法被处理\n- C. db.query 的结果不能直接 res.json\n- D. async 函数会导致内存泄漏\n\n**参考答案**　B\n\nNode.js 事件循环是单线程的，heavyComputeSync 运行期间无法处理任何其他连接的回调，表现为全站卡顿。CPU 密集任务应交给 worker_threads、子进程或拆分为分片异步执行。A、C、D 均不成立。",
+    "knowledgePoints": [
+      "nd-kp-0008"
+    ],
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-node-express-q-6",
+      "mod-node-express-q-14"
+    ]
   },
   {
     "id": "mod-node-express-l-5",
     "courseId": "mod-node-express-c-3",
     "order": 1,
-    "title": "Node.js 与 Express 后端开发 缓存优化与垃圾回收调优",
+    "title": "流式处理与多核并发",
     "slug": "lesson-3-1",
-    "summary": "定位运行时的内存与缓存瓶颈，学习垃圾回收算法调优实践。",
-    "contentMarkdown": "# Node.js 与 Express 后端开发 缓存优化与垃圾回收调优\n          \n## 1. 概述与背景\n在进行 `Node.js 与 Express 后端开发` 的开发实践中，`Node.js 与 Express 后端开发 缓存优化与垃圾回收调优` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// Node.js 与 Express 后端开发 生产实践示例\nconsole.log(\"Initializing Node.js 与 Express 后端开发 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
+    "summary": "研习主题包括Stream、性能、cluster、部署。",
+    "contentMarkdown": "## 例题1 · 性能\n\nNode.js 中读取大文件并通过 HTTP 返回，最节省内存的方式是？\n\n- A. fs.readFileSync 读入内存后 res.end(data)\n- B. fs.readFile 回调中 res.end(data)\n- C. fs.createReadStream(file).pipe(res) 流式传输\n- D. 先把文件转成 Base64 字符串再分段发送\n\n**参考答案**　C\n\ncreateReadStream 配合 pipe 以小块（默认 64KB）边读边发，内存占用恒定且自带背压处理。readFile/readFileSync 会把整个文件载入内存，大文件易导致内存暴涨；Base64 还会使体积增大约 33%。\n\n## 例题2 · 部署\n\n一个 Express 服务在压测时 QPS 上不去，CPU 单核跑满而其余核空闲。最合理的第一步优化是？\n\n- A. 把所有 require 改成动态 import\n- B. 使用 cluster 模块或 PM2 集群模式按 CPU 核数启动多个进程\n- C. 把 Node.js 升级到最新版本即可解决\n- D. 将所有同步代码包在 setTimeout 中\n\n**参考答案**　B\n\nNode.js 的 JS 执行是单线程的，单进程只能吃满一个核。cluster/PM2 cluster 模式按核数 fork 多个 worker 共享端口，可线性提升吞吐。动态 import 与 setTimeout 包裹并不能利用多核；升级版本不解决单线程模型限制。",
     "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-node-express-q-10",
+      "mod-node-express-q-13"
+    ]
   },
   {
     "id": "mod-node-express-l-6",
     "courseId": "mod-node-express-c-3",
     "order": 2,
-    "title": "Node.js 与 Express 后端开发 可观测性日志与分布式链路监控",
+    "title": "身份认证与服务端校验",
     "slug": "lesson-3-2",
-    "summary": "配置全局日志收集管道，分析高负载服务下的运行指标波动。",
-    "contentMarkdown": "# Node.js 与 Express 后端开发 可观测性日志与分布式链路监控\n          \n## 1. 概述与背景\n在进行 `Node.js 与 Express 后端开发` 的开发实践中，`Node.js 与 Express 后端开发 可观测性日志与分布式链路监控` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// Node.js 与 Express 后端开发 生产实践示例\nconsole.log(\"Initializing Node.js 与 Express 后端开发 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括JWT、认证、安全、Express。",
+    "contentMarkdown": "## 例题1 · 认证\n\n关于 JWT（JSON Web Token）认证，下列说法正确的是？\n\n- A. JWT 的 payload 是加密的，客户端无法读取\n- B. 服务器需要在数据库中保存每个 JWT 才能校验\n- C. JWT 由 header、payload、signature 三部分组成，签名用于防篡改\n- D. JWT 一旦签发可以由服务器随时单方面修改其内容\n\n**参考答案**　C\n\nJWT 三段式结构以 . 分隔，前两段仅是 Base64Url 编码（可解码读取，不应放敏感明文），签名基于密钥保证不可篡改。JWT 是无状态的，服务器无需存储；签发后内容不可改，只能等过期或借助黑名单机制失效。\n\n## 例题2 · Express\n\n以下哪些措施有助于提升 Express 应用的安全性？\n\n- A. 使用 helmet 设置安全相关的 HTTP 响应头\n- B. 对用户输入做校验与转义，防止 XSS 与注入\n- C. 使用 express-rate-limit 等中间件限制请求频率\n- D. 把 JWT 密钥硬编码在源码中方便部署\n\n**参考答案**　A、B、C\n\nhelmet、输入校验、限流都是标准安全实践。密钥硬编码进源码会随代码泄漏而失守，应放入环境变量或密钥管理服务，D 是反模式。",
+    "knowledgePoints": [
+      "nd-kp-0019",
+      "nd-kp-0014"
+    ],
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-node-express-q-7",
+      "mod-node-express-q-17"
+    ]
   }
 ]

@@ -32,7 +32,9 @@
     ],
     "difficulty": "easy",
     "chapter": "mod-node-express-c-1",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "nd-kp-0001"
+    ],
     "estimated_time": 3
   },
   {
@@ -67,8 +69,11 @@
       "路由"
     ],
     "difficulty": "easy",
-    "chapter": "mod-node-express-c-2",
-    "knowledge_points": [],
+    "chapter": "mod-node-express-c-1",
+    "knowledge_points": [
+      "nd-kp-0014",
+      "nd-kp-0015"
+    ],
     "estimated_time": 3
   },
   {
@@ -104,7 +109,9 @@
     ],
     "difficulty": "easy",
     "chapter": "mod-node-express-c-3",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "nd-kp-0002"
+    ],
     "estimated_time": 3
   },
   {
@@ -139,8 +146,11 @@
       "中间件"
     ],
     "difficulty": "easy",
-    "chapter": "mod-node-express-c-1",
-    "knowledge_points": [],
+    "chapter": "mod-node-express-c-2",
+    "knowledge_points": [
+      "nd-kp-0014",
+      "nd-kp-0016"
+    ],
     "estimated_time": 3
   },
   {
@@ -176,7 +186,10 @@
     ],
     "difficulty": "easy",
     "chapter": "mod-node-express-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "nd-kp-0014",
+      "nd-kp-0016"
+    ],
     "estimated_time": 3
   },
   {
@@ -211,8 +224,10 @@
       "异步编程"
     ],
     "difficulty": "medium",
-    "chapter": "mod-node-express-c-3",
-    "knowledge_points": [],
+    "chapter": "mod-node-express-c-2",
+    "knowledge_points": [
+      "nd-kp-0008"
+    ],
     "estimated_time": 3
   },
   {
@@ -247,8 +262,10 @@
       "认证"
     ],
     "difficulty": "medium",
-    "chapter": "mod-node-express-c-1",
-    "knowledge_points": [],
+    "chapter": "mod-node-express-c-3",
+    "knowledge_points": [
+      "nd-kp-0019"
+    ],
     "estimated_time": 3
   },
   {
@@ -284,7 +301,10 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-node-express-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "nd-kp-0014",
+      "nd-kp-0017"
+    ],
     "estimated_time": 3
   },
   {
@@ -319,8 +339,10 @@
       "HTTP"
     ],
     "difficulty": "medium",
-    "chapter": "mod-node-express-c-3",
-    "knowledge_points": [],
+    "chapter": "mod-node-express-c-1",
+    "knowledge_points": [
+      "nd-kp-0013"
+    ],
     "estimated_time": 3
   },
   {
@@ -355,7 +377,7 @@
       "性能"
     ],
     "difficulty": "medium",
-    "chapter": "mod-node-express-c-1",
+    "chapter": "mod-node-express-c-3",
     "knowledge_points": [],
     "estimated_time": 3
   },
@@ -391,8 +413,10 @@
       "依赖管理"
     ],
     "difficulty": "medium",
-    "chapter": "mod-node-express-c-2",
-    "knowledge_points": [],
+    "chapter": "mod-node-express-c-1",
+    "knowledge_points": [
+      "nd-kp-0002"
+    ],
     "estimated_time": 3
   },
   {
@@ -428,7 +452,10 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-node-express-c-3",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "nd-kp-0014",
+      "nd-kp-0015"
+    ],
     "estimated_time": 3
   },
   {
@@ -464,7 +491,7 @@
       "部署"
     ],
     "difficulty": "hard",
-    "chapter": "mod-node-express-c-1",
+    "chapter": "mod-node-express-c-3",
     "knowledge_points": [],
     "estimated_time": 3
   },
@@ -502,7 +529,9 @@
     ],
     "difficulty": "hard",
     "chapter": "mod-node-express-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "nd-kp-0008"
+    ],
     "estimated_time": 3
   },
   {
@@ -540,7 +569,9 @@
     ],
     "difficulty": "easy",
     "chapter": "mod-node-express-c-3",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "nd-kp-0001"
+    ],
     "estimated_time": 3
   },
   {
@@ -578,7 +609,9 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-node-express-c-1",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "nd-kp-0005"
+    ],
     "estimated_time": 3
   },
   {
@@ -615,8 +648,10 @@
       "Express"
     ],
     "difficulty": "medium",
-    "chapter": "mod-node-express-c-2",
-    "knowledge_points": [],
+    "chapter": "mod-node-express-c-3",
+    "knowledge_points": [
+      "nd-kp-0014"
+    ],
     "estimated_time": 3
   },
   {
@@ -655,7 +690,9 @@
     ],
     "difficulty": "hard",
     "chapter": "mod-node-express-c-3",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "nd-kp-0008"
+    ],
     "estimated_time": 3
   },
   {
@@ -674,7 +711,10 @@
     ],
     "difficulty": "easy",
     "chapter": "mod-node-express-c-1",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "nd-kp-0014",
+      "nd-kp-0016"
+    ],
     "estimated_time": 3
   },
   {
@@ -693,7 +733,9 @@
     ],
     "difficulty": "easy",
     "chapter": "mod-node-express-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "nd-kp-0001"
+    ],
     "estimated_time": 3
   },
   {
@@ -712,7 +754,10 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-node-express-c-3",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "nd-kp-0014",
+      "nd-kp-0013"
+    ],
     "estimated_time": 3
   },
   {
@@ -731,7 +776,9 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-node-express-c-1",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "nd-kp-0002"
+    ],
     "estimated_time": 3
   },
   {
@@ -750,7 +797,9 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-node-express-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "nd-kp-0006"
+    ],
     "estimated_time": 5
   },
   {

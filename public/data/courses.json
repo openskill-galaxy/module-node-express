@@ -1,71 +1,70 @@
 [
   {
     "id": "mod-node-express-c-1",
-    "title": "Node.js 与 Express 后端开发 架构原理与初始化",
+    "title": "模块系统与依赖锁定 / 路由参数与 HTTP 语义",
     "slug": "course-1",
-    "summary": "深度探索 Node.js 与 Express 后端开发 的设计理念、运行架构以及初始化配置引导。",
+    "summary": "例题研习覆盖模块系统、ESM、npm、依赖管理、Express、路由、REST API、HTTP。",
     "order": 1,
     "difficulty": "easy",
-    "estimatedHours": 57,
+    "estimatedHours": 0.4,
     "lessons": [
       "mod-node-express-l-1",
       "mod-node-express-l-2"
     ],
     "tags": [
-      "Node.js",
-      "Express",
-      "后端开发",
-      "REST API",
-      "JWT",
+      "模块系统",
+      "ESM",
       "npm",
-      "异步编程",
-      "全栈开发"
+      "依赖管理",
+      "Express",
+      "路由",
+      "REST API",
+      "HTTP"
     ]
   },
   {
     "id": "mod-node-express-c-2",
-    "title": "Node.js 与 Express 后端开发 核心机制与开发实战",
+    "title": "中间件顺序与错误处理 / 事件循环与异步任务",
     "slug": "course-2",
-    "summary": "掌握 Node.js 与 Express 后端开发 的核心组件、API 接口调用以及本地开发调试。",
+    "summary": "例题研习覆盖Express、中间件、错误处理、事件循环、异步编程、性能、worker_threads。",
     "order": 2,
     "difficulty": "easy",
-    "estimatedHours": 57,
+    "estimatedHours": 0.4,
     "lessons": [
       "mod-node-express-l-3",
       "mod-node-express-l-4"
     ],
     "tags": [
-      "Node.js",
       "Express",
-      "后端开发",
-      "REST API",
-      "JWT",
-      "npm",
+      "中间件",
+      "错误处理",
+      "事件循环",
       "异步编程",
-      "全栈开发"
+      "性能",
+      "worker_threads"
     ]
   },
   {
     "id": "mod-node-express-c-3",
-    "title": "Node.js 与 Express 后端开发 高级优化与生产部署",
+    "title": "流式处理与多核并发 / 身份认证与服务端校验",
     "slug": "course-3",
-    "summary": "学习如何进行系统性能监控调优、高可用集群部署与数据存储。",
+    "summary": "例题研习覆盖Stream、性能、cluster、部署、JWT、认证、安全、Express。",
     "order": 3,
     "difficulty": "easy",
-    "estimatedHours": 57,
+    "estimatedHours": 0.4,
     "lessons": [
       "mod-node-express-l-5",
       "mod-node-express-l-6"
     ],
     "tags": [
-      "Node.js",
-      "Express",
-      "后端开发",
-      "REST API",
+      "Stream",
+      "性能",
+      "cluster",
+      "部署",
       "JWT",
-      "npm",
-      "异步编程",
-      "全栈开发"
+      "认证",
+      "安全",
+      "Express"
     ]
   }
 ]
